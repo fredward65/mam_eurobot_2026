@@ -1,0 +1,84 @@
+[0.968s] Invoking command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /workspaces/mam_eurobot_2026/build/mam_eurobot_2026 -- -j8 -l8
+[2.744s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[11.494s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[12.632s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[13.221s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[13.285s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[13.369s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[13.556s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.813s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[14.365s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[14.461s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[19.423s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[19.943s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[20.071s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[430.795s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[430.816s] -- Configured cppcheck include dirs: /workspaces/mam_eurobot_2026/include
+[430.826s] -- Configured cppcheck exclude dirs and/or files: 
+[527.516s] -- Added test 'flake8' to check Python code syntax and style conventions
+[615.614s] -- Added test 'lint_cmake' to check CMake code style
+[659.262s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1044.508s] -- Added test 'uncrustify' to check C / C++ code style
+[1044.545s] -- Configured uncrustify additional arguments: 
+[1091.199s] -- Added test 'xmllint' to check XML markup files
+[1092.296s] -- Configuring done
+[1097.128s] -- Generating done
+[1100.170s] -- Build files have been written to: /workspaces/mam_eurobot_2026/build/mam_eurobot_2026
+[1101.228s] [35m[1mConsolidate compiler generated dependencies of target cpp_test[0m
+[1109.122s] [100%] Built target cpp_test
+[1109.859s] [100%] Built target ament_cmake_python_symlink_mam_eurobot_2026
+[1117.809s] running egg_info
+[1117.845s] writing mam_eurobot_2026.egg-info/PKG-INFO
+[1117.910s] writing dependency_links to mam_eurobot_2026.egg-info/dependency_links.txt
+[1118.001s] writing top-level names to mam_eurobot_2026.egg-info/top_level.txt
+[1118.287s] reading manifest file 'mam_eurobot_2026.egg-info/SOURCES.txt'
+[1118.658s] writing manifest file 'mam_eurobot_2026.egg-info/SOURCES.txt'
+[1118.915s] [100%] Built target ament_cmake_python_build_mam_eurobot_2026_egg
+[1119.215s] Invoked command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /workspaces/mam_eurobot_2026/build/mam_eurobot_2026 -- -j8 -l8
+[1119.446s] Invoking command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /workspaces/mam_eurobot_2026/build/mam_eurobot_2026
+[1119.541s] -- Install configuration: ""
+[1119.676s] -- Execute custom install script
+[1119.819s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/cpp_test
+[1120.210s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/arena.launch.py
+[1120.378s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/arena.launch.xml
+[1120.661s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/slam_launch.py
+[1121.051s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/worlds/arena_world.sdf
+[1123.771s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/beaconB.sdf
+[1124.123s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/beaconY.sdf
+[1124.582s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/model.config
+[1124.952s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/aruco_36.png
+[1125.687s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/aruco_47.png
+[1126.031s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/crate_aruco.sdf
+[1126.480s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/model.config
+[1126.742s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/model.sdf
+[1127.066s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/cursor/cursor.SLDPRT
+[1127.327s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/mat.png
+[1127.727s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/mat_small.png
+[1128.521s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/model.config
+[1129.124s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/model.sdf
+[1129.628s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/playground.jpeg
+[1130.037s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/table.png
+[1130.568s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/Aruco3.png
+[1131.109s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/model.config
+[1131.716s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/model.sdf
+[1132.376s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/CMakeLists.txt
+[1133.144s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/config/joint_names_test.yaml
+[1133.787s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/export.log
+[1134.435s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/launch/display.launch
+[1135.175s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/launch/gazebo.launch
+[1135.855s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/meshes/base_link.STL
+[1136.596s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/meshes/servo.STL
+[1136.965s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/package.xml
+[1137.718s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/urdf/test.csv
+[1138.430s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/urdf/test.urdf
+[1138.985s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/wall_test/model.config
+[1139.361s] -- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/wall_test/wall.sdf
+[1139.371s] [31mCMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:100 (message):
+[1139.386s]   ament_cmake_symlink_install_directory() can't find
+[1139.393s]   '/workspaces/mam_eurobot_2026/config'
+[1139.403s] Call Stack (most recent call first):
+[1139.408s]   ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:326 (ament_cmake_symlink_install_directory)
+[1139.416s]   cmake_install.cmake:46 (include)
+[1139.424s] 
+[1139.450s] [0m
+[1139.488s] Invoked command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /workspaces/mam_eurobot_2026/build/mam_eurobot_2026

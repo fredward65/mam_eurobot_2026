@@ -1,0 +1,103 @@
+[1.990s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[1.992s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73db5ed7c0d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73db5eef96c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73db5eef96c0>>, mixin_verb=('build',))
+[3.511s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[3.514s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[3.515s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[3.516s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[3.516s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[3.518s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[3.518s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/workspaces/mam_eurobot_2026'
+[3.526s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[3.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[3.529s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[3.531s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[3.532s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[3.534s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[3.534s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[3.535s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[3.539s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[3.667s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'mam_eurobot_2026'
+[3.668s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[3.669s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[3.670s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[3.674s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[3.676s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[3.809s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_args' from command line to 'None'
+[3.810s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_target' from command line to 'None'
+[3.811s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.811s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_clean_cache' from command line to 'False'
+[3.812s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_clean_first' from command line to 'False'
+[3.813s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'cmake_force_configure' from command line to 'False'
+[3.813s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'ament_cmake_args' from command line to 'None'
+[3.814s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'catkin_cmake_args' from command line to 'None'
+[3.814s] Level 5:colcon.colcon_core.verb:set package 'mam_eurobot_2026' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.815s] DEBUG:colcon.colcon_core.verb:Building package 'mam_eurobot_2026' with the following arguments: {'ament_cmake_args': None, 'build_base': '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026', 'merge_install': False, 'path': '/workspaces/mam_eurobot_2026', 'symlink_install': True, 'test_result_base': None}
+[3.816s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.825s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.826s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/workspaces/mam_eurobot_2026' with build type 'ament_cmake'
+[3.828s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/workspaces/mam_eurobot_2026'
+[3.849s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.851s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.851s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /workspaces/mam_eurobot_2026 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspaces/mam_eurobot_2026/install/mam_eurobot_2026
+[487.795s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /workspaces/mam_eurobot_2026 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/workspaces/mam_eurobot_2026/install/mam_eurobot_2026
+[487.837s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /workspaces/mam_eurobot_2026/build/mam_eurobot_2026 -- -j8 -l8
+[493.349s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /workspaces/mam_eurobot_2026/build/mam_eurobot_2026 -- -j8 -l8
+[493.679s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /workspaces/mam_eurobot_2026/build/mam_eurobot_2026
+[509.668s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mam_eurobot_2026)
+[509.673s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /workspaces/mam_eurobot_2026/build/mam_eurobot_2026
+[509.695s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026' for CMake module files
+[510.005s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026' for CMake config files
+[510.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('mam_eurobot_2026', 'cmake_prefix_path')
+[510.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.ps1'
+[510.918s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.dsv'
+[510.948s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.sh'
+[511.058s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib'
+[511.072s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/bin'
+[511.078s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/pkgconfig/mam_eurobot_2026.pc'
+[511.108s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/python3.10/site-packages'
+[511.123s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/bin'
+[511.130s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.ps1'
+[511.270s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.dsv'
+[511.362s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.sh'
+[511.439s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.bash'
+[511.503s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.zsh'
+[511.560s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/colcon-core/packages/mam_eurobot_2026)
+[511.663s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mam_eurobot_2026)
+[511.664s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026' for CMake module files
+[512.183s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026' for CMake config files
+[512.991s] Level 1:colcon.colcon_core.shell:create_environment_hook('mam_eurobot_2026', 'cmake_prefix_path')
+[512.993s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.ps1'
+[513.018s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.dsv'
+[513.049s] INFO:colcon.colcon_core.shell:Creating environment hook '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/hook/cmake_prefix_path.sh'
+[513.072s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib'
+[513.089s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/bin'
+[513.090s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/pkgconfig/mam_eurobot_2026.pc'
+[513.095s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/python3.10/site-packages'
+[513.103s] Level 1:colcon.colcon_core.environment:checking '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/bin'
+[513.107s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.ps1'
+[513.119s] INFO:colcon.colcon_core.shell:Creating package descriptor '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.dsv'
+[513.135s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.sh'
+[513.173s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.bash'
+[513.212s] INFO:colcon.colcon_core.shell:Creating package script '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.zsh'
+[513.241s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/colcon-core/packages/mam_eurobot_2026)
+[513.263s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[513.264s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[513.266s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[513.267s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[513.362s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[513.363s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[513.367s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[513.368s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[513.381s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[513.382s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[513.385s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/mam_eurobot_2026/install/local_setup.ps1'
+[513.466s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/mam_eurobot_2026/install/_local_setup_util_ps1.py'
+[513.500s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/mam_eurobot_2026/install/setup.ps1'
+[513.585s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/mam_eurobot_2026/install/local_setup.sh'
+[513.658s] INFO:colcon.colcon_core.shell:Creating prefix util module '/workspaces/mam_eurobot_2026/install/_local_setup_util_sh.py'
+[513.675s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/mam_eurobot_2026/install/setup.sh'
+[513.740s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/mam_eurobot_2026/install/local_setup.bash'
+[513.762s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/mam_eurobot_2026/install/setup.bash'
+[513.785s] INFO:colcon.colcon_core.shell:Creating prefix script '/workspaces/mam_eurobot_2026/install/local_setup.zsh'
+[513.859s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/workspaces/mam_eurobot_2026/install/setup.zsh'

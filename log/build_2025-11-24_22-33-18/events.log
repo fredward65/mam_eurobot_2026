@@ -1,0 +1,346 @@
+[0.000000] (-) TimerEvent: {}
+[0.001293] (mam_eurobot_2026) JobQueued: {'identifier': 'mam_eurobot_2026', 'dependencies': OrderedDict()}
+[0.002131] (mam_eurobot_2026) JobStarted: {'identifier': 'mam_eurobot_2026'}
+[0.058592] (mam_eurobot_2026) JobProgress: {'identifier': 'mam_eurobot_2026', 'progress': 'cmake'}
+[0.097159] (-) TimerEvent: {}
+[0.102046] (mam_eurobot_2026) JobProgress: {'identifier': 'mam_eurobot_2026', 'progress': 'build'}
+[0.113532] (mam_eurobot_2026) Command: {'cmd': ['/usr/bin/cmake', '--build', '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026', '--', '-j8', '-l8'], 'cwd': '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', 'docker-desktop'), ('GIT_ASKPASS', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/extensions/git/dist/askpass.sh'), ('PIPX_HOME', '/usr/local/py-utils'), ('SHLVL', '2'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/bin/helpers/browser.sh'), ('HOME', '/home/rosdev'), ('TERM_PROGRAM_VERSION', '1.106.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-3cb91213-d65b-486d-ab79-583badb3b0ca.sock'), ('PIPX_BIN_DIR', '/usr/local/py-utils/bin'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('PYTHON_PATH', '/usr/local/python/current'), ('WAYLAND_DISPLAY', 'vscode-wayland-02053c9f-91d7-4c34-8f7b-b82df77a67b1.sock'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-f46051c4-f330-4d9c-9b42-466f21fa8388.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/rosdev/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/rosdev/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/bin/remote-cli:/home/rosdev/.local/bin:/opt/ros/humble/bin:/usr/local/python/current/bin:/usr/local/py-utils/bin:/usr/local/jupyter:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/tmp/user/1000'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/.X11-unix/X1","/home/rosdev/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/.noConfigDebugAdapterEndpoints/endpoint-f590fb8107e3c84a.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/rosdev/.vscode-server/data/User/workspaceStorage/bc1bb9570a717038ea55491a850aa6a6/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/user/1000/vscode-git-98f75da46d.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X1'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.197355] (-) TimerEvent: {}
+[0.298389] (-) TimerEvent: {}
+[0.399428] (-) TimerEvent: {}
+[0.500432] (-) TimerEvent: {}
+[0.553596] (mam_eurobot_2026) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_symlink_mam_eurobot_2026\n'}
+[0.600658] (-) TimerEvent: {}
+[0.701831] (-) TimerEvent: {}
+[0.775080] (mam_eurobot_2026) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/cpp_test.dir/src/cpp_test.cpp.o\x1b[0m\n'}
+[0.802092] (-) TimerEvent: {}
+[0.902998] (-) TimerEvent: {}
+[1.004014] (-) TimerEvent: {}
+[1.105081] (-) TimerEvent: {}
+[1.206195] (-) TimerEvent: {}
+[1.307191] (-) TimerEvent: {}
+[1.408138] (-) TimerEvent: {}
+[1.417556] (mam_eurobot_2026) StdoutLine: {'line': b'running egg_info\n'}
+[1.424866] (mam_eurobot_2026) StdoutLine: {'line': b'writing mam_eurobot_2026.egg-info/PKG-INFO\n'}
+[1.435189] (mam_eurobot_2026) StdoutLine: {'line': b'writing dependency_links to mam_eurobot_2026.egg-info/dependency_links.txt\n'}
+[1.449317] (mam_eurobot_2026) StdoutLine: {'line': b'writing top-level names to mam_eurobot_2026.egg-info/top_level.txt\n'}
+[1.508346] (-) TimerEvent: {}
+[1.519017] (mam_eurobot_2026) StdoutLine: {'line': b"reading manifest file 'mam_eurobot_2026.egg-info/SOURCES.txt'\n"}
+[1.608516] (-) TimerEvent: {}
+[1.621281] (mam_eurobot_2026) StdoutLine: {'line': b"writing manifest file 'mam_eurobot_2026.egg-info/SOURCES.txt'\n"}
+[1.698839] (mam_eurobot_2026) StdoutLine: {'line': b'[ 50%] Built target ament_cmake_python_build_mam_eurobot_2026_egg\n'}
+[1.708711] (-) TimerEvent: {}
+[1.809738] (-) TimerEvent: {}
+[1.910937] (-) TimerEvent: {}
+[2.012030] (-) TimerEvent: {}
+[2.113169] (-) TimerEvent: {}
+[2.214231] (-) TimerEvent: {}
+[2.315363] (-) TimerEvent: {}
+[2.416515] (-) TimerEvent: {}
+[2.517707] (-) TimerEvent: {}
+[2.618788] (-) TimerEvent: {}
+[2.720039] (-) TimerEvent: {}
+[2.821185] (-) TimerEvent: {}
+[2.922348] (-) TimerEvent: {}
+[3.023470] (-) TimerEvent: {}
+[3.124653] (-) TimerEvent: {}
+[3.225694] (-) TimerEvent: {}
+[3.326849] (-) TimerEvent: {}
+[3.427959] (-) TimerEvent: {}
+[3.528957] (-) TimerEvent: {}
+[3.637307] (-) TimerEvent: {}
+[3.738397] (-) TimerEvent: {}
+[3.839417] (-) TimerEvent: {}
+[3.940269] (-) TimerEvent: {}
+[4.041343] (-) TimerEvent: {}
+[4.142532] (-) TimerEvent: {}
+[4.243510] (-) TimerEvent: {}
+[4.344603] (-) TimerEvent: {}
+[4.445682] (-) TimerEvent: {}
+[4.546678] (-) TimerEvent: {}
+[4.647806] (-) TimerEvent: {}
+[4.748770] (-) TimerEvent: {}
+[4.849876] (-) TimerEvent: {}
+[4.951014] (-) TimerEvent: {}
+[5.052104] (-) TimerEvent: {}
+[5.153201] (-) TimerEvent: {}
+[5.254216] (-) TimerEvent: {}
+[5.355048] (-) TimerEvent: {}
+[5.455985] (-) TimerEvent: {}
+[5.556961] (-) TimerEvent: {}
+[5.657955] (-) TimerEvent: {}
+[5.759048] (-) TimerEvent: {}
+[5.860234] (-) TimerEvent: {}
+[5.961213] (-) TimerEvent: {}
+[6.062355] (-) TimerEvent: {}
+[6.163404] (-) TimerEvent: {}
+[6.264392] (-) TimerEvent: {}
+[6.365352] (-) TimerEvent: {}
+[6.466373] (-) TimerEvent: {}
+[6.567447] (-) TimerEvent: {}
+[6.668458] (-) TimerEvent: {}
+[6.769503] (-) TimerEvent: {}
+[6.870583] (-) TimerEvent: {}
+[6.971784] (-) TimerEvent: {}
+[7.072711] (-) TimerEvent: {}
+[7.173668] (-) TimerEvent: {}
+[7.274713] (-) TimerEvent: {}
+[7.375910] (-) TimerEvent: {}
+[7.476924] (-) TimerEvent: {}
+[7.577837] (-) TimerEvent: {}
+[7.678910] (-) TimerEvent: {}
+[7.779844] (-) TimerEvent: {}
+[7.880818] (-) TimerEvent: {}
+[7.981671] (-) TimerEvent: {}
+[8.082772] (-) TimerEvent: {}
+[8.183831] (-) TimerEvent: {}
+[8.284776] (-) TimerEvent: {}
+[8.385780] (-) TimerEvent: {}
+[8.486759] (-) TimerEvent: {}
+[8.587902] (-) TimerEvent: {}
+[8.689031] (-) TimerEvent: {}
+[8.790051] (-) TimerEvent: {}
+[8.891169] (-) TimerEvent: {}
+[8.992414] (-) TimerEvent: {}
+[9.093500] (-) TimerEvent: {}
+[9.194615] (-) TimerEvent: {}
+[9.295719] (-) TimerEvent: {}
+[9.396769] (-) TimerEvent: {}
+[9.497794] (-) TimerEvent: {}
+[9.598734] (-) TimerEvent: {}
+[9.699885] (-) TimerEvent: {}
+[9.800859] (-) TimerEvent: {}
+[9.901961] (-) TimerEvent: {}
+[10.002984] (-) TimerEvent: {}
+[10.103967] (-) TimerEvent: {}
+[10.204971] (-) TimerEvent: {}
+[10.305928] (-) TimerEvent: {}
+[10.406951] (-) TimerEvent: {}
+[10.507930] (-) TimerEvent: {}
+[10.608808] (-) TimerEvent: {}
+[10.709745] (-) TimerEvent: {}
+[10.810593] (-) TimerEvent: {}
+[10.911427] (-) TimerEvent: {}
+[11.012248] (-) TimerEvent: {}
+[11.113050] (-) TimerEvent: {}
+[11.214090] (-) TimerEvent: {}
+[11.314944] (-) TimerEvent: {}
+[11.416102] (-) TimerEvent: {}
+[11.517394] (-) TimerEvent: {}
+[11.618420] (-) TimerEvent: {}
+[11.719201] (-) TimerEvent: {}
+[11.820125] (-) TimerEvent: {}
+[11.920943] (-) TimerEvent: {}
+[12.021820] (-) TimerEvent: {}
+[12.033708] (mam_eurobot_2026) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable cpp_test\x1b[0m\n'}
+[12.122064] (-) TimerEvent: {}
+[12.222936] (-) TimerEvent: {}
+[12.333171] (-) TimerEvent: {}
+[12.433868] (-) TimerEvent: {}
+[12.534913] (-) TimerEvent: {}
+[12.635817] (-) TimerEvent: {}
+[12.736737] (-) TimerEvent: {}
+[12.837637] (-) TimerEvent: {}
+[12.938691] (-) TimerEvent: {}
+[13.039745] (-) TimerEvent: {}
+[13.140617] (-) TimerEvent: {}
+[13.241733] (-) TimerEvent: {}
+[13.342572] (-) TimerEvent: {}
+[13.443675] (-) TimerEvent: {}
+[13.544661] (-) TimerEvent: {}
+[13.645675] (-) TimerEvent: {}
+[13.746615] (-) TimerEvent: {}
+[13.847670] (-) TimerEvent: {}
+[13.948778] (-) TimerEvent: {}
+[14.049819] (-) TimerEvent: {}
+[14.150799] (-) TimerEvent: {}
+[14.251846] (-) TimerEvent: {}
+[14.355932] (-) TimerEvent: {}
+[14.456910] (-) TimerEvent: {}
+[14.557856] (-) TimerEvent: {}
+[14.659122] (-) TimerEvent: {}
+[14.760263] (-) TimerEvent: {}
+[14.861206] (-) TimerEvent: {}
+[14.961962] (-) TimerEvent: {}
+[15.063028] (-) TimerEvent: {}
+[15.163904] (-) TimerEvent: {}
+[15.264767] (-) TimerEvent: {}
+[15.365767] (-) TimerEvent: {}
+[15.466582] (-) TimerEvent: {}
+[15.494133] (mam_eurobot_2026) StdoutLine: {'line': b'[100%] Built target cpp_test\n'}
+[15.555677] (mam_eurobot_2026) CommandEnded: {'returncode': 0}
+[15.566791] (-) TimerEvent: {}
+[15.595779] (mam_eurobot_2026) JobProgress: {'identifier': 'mam_eurobot_2026', 'progress': 'install'}
+[15.625364] (mam_eurobot_2026) Command: {'cmd': ['/usr/bin/cmake', '--install', '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026'], 'cwd': '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('HOSTNAME', 'docker-desktop'), ('GIT_ASKPASS', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/extensions/git/dist/askpass.sh'), ('PIPX_HOME', '/usr/local/py-utils'), ('SHLVL', '2'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/bin/helpers/browser.sh'), ('HOME', '/home/rosdev'), ('TERM_PROGRAM_VERSION', '1.106.2'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-3cb91213-d65b-486d-ab79-583badb3b0ca.sock'), ('PIPX_BIN_DIR', '/usr/local/py-utils/bin'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('REMOTE_CONTAINERS', 'true'), ('PYTHON_PATH', '/usr/local/python/current'), ('WAYLAND_DISPLAY', 'vscode-wayland-02053c9f-91d7-4c34-8f7b-b82df77a67b1.sock'), ('ROS_DISTRO', 'humble'), ('REMOTE_CONTAINERS_IPC', '/tmp/vscode-remote-containers-ipc-f46051c4-f330-4d9c-9b42-466f21fa8388.sock'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/rosdev/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/rosdev/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/vscode/vscode-server/bin/linux-x64/1e3c50d64110be466c0b4a45222e81d2c9352888/bin/remote-cli:/home/rosdev/.local/bin:/opt/ros/humble/bin:/usr/local/python/current/bin:/usr/local/py-utils/bin:/usr/local/jupyter:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/tmp/user/1000'), ('REMOTE_CONTAINERS_SOCKETS', '["/tmp/.X11-unix/X1","/home/rosdev/.gnupg/S.gpg-agent"]'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/rosdev/.vscode-server/extensions/ms-python.debugpy-2025.16.0/.noConfigDebugAdapterEndpoints/endpoint-f590fb8107e3c84a.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/rosdev/.vscode-server/data/User/workspaceStorage/bc1bb9570a717038ea55491a850aa6a6/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/user/1000/vscode-git-98f75da46d.sock'), ('TERM_PROGRAM', 'vscode'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('REMOTE_CONTAINERS_DISPLAY_SOCK', '/tmp/.X11-unix/X1'), ('SHELL', '/bin/bash'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/workspaces/mam_eurobot_2026/build/mam_eurobot_2026'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[15.664507] (mam_eurobot_2026) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.666950] (-) TimerEvent: {}
+[15.688009] (mam_eurobot_2026) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[15.741474] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/cpp_test\n'}
+[15.767249] (-) TimerEvent: {}
+[15.825735] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/arena.launch.py\n'}
+[15.867503] (-) TimerEvent: {}
+[15.876224] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/arena.launch.xml\n'}
+[15.927135] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/combined.launch.py\n'}
+[15.967713] (-) TimerEvent: {}
+[15.976408] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/launch/slam.launch.py\n'}
+[16.046980] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/worlds/arena_world.sdf\n'}
+[16.067938] (-) TimerEvent: {}
+[16.168777] (-) TimerEvent: {}
+[16.269711] (-) TimerEvent: {}
+[16.370640] (-) TimerEvent: {}
+[16.471462] (-) TimerEvent: {}
+[16.487819] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/beaconB.sdf\n'}
+[16.552753] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/beaconY.sdf\n'}
+[16.571701] (-) TimerEvent: {}
+[16.618317] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/beacons/model.config\n'}
+[16.671886] (-) TimerEvent: {}
+[16.686399] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/aruco_36.png\n'}
+[16.751646] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/aruco_47.png\n'}
+[16.772047] (-) TimerEvent: {}
+[16.817380] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/crate_aruco.sdf\n'}
+[16.872262] (-) TimerEvent: {}
+[16.879509] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/model.config\n'}
+[16.948208] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/crate/model.sdf\n'}
+[16.972470] (-) TimerEvent: {}
+[17.016274] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/cursor/cursor.SLDPRT\n'}
+[17.072680] (-) TimerEvent: {}
+[17.079264] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/mat.png\n'}
+[17.136719] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/mat_small.png\n'}
+[17.172962] (-) TimerEvent: {}
+[17.204929] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/model.config\n'}
+[17.270321] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/model.sdf\n'}
+[17.273122] (-) TimerEvent: {}
+[17.337143] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/playground.jpeg\n'}
+[17.373342] (-) TimerEvent: {}
+[17.414625] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/mat/table.png\n'}
+[17.473563] (-) TimerEvent: {}
+[17.481391] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/Aruco3.png\n'}
+[17.545946] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/model.config\n'}
+[17.573833] (-) TimerEvent: {}
+[17.613896] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/model.sdf\n'}
+[17.674040] (-) TimerEvent: {}
+[17.703147] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/CMakeLists.txt\n'}
+[17.774337] (-) TimerEvent: {}
+[17.823719] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/config/joint_names_test.yaml\n'}
+[17.874526] (-) TimerEvent: {}
+[17.915844] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/export.log\n'}
+[17.974744] (-) TimerEvent: {}
+[18.028751] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/launch/display.launch\n'}
+[18.075006] (-) TimerEvent: {}
+[18.134207] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/launch/gazebo.launch\n'}
+[18.175350] (-) TimerEvent: {}
+[18.244444] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/meshes/base_link.STL\n'}
+[18.275504] (-) TimerEvent: {}
+[18.357241] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/meshes/servo.STL\n'}
+[18.375711] (-) TimerEvent: {}
+[18.444528] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/package.xml\n'}
+[18.475971] (-) TimerEvent: {}
+[18.555610] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/urdf/test.csv\n'}
+[18.576195] (-) TimerEvent: {}
+[18.660750] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/simple_robot/test/urdf/test.urdf\n'}
+[18.676455] (-) TimerEvent: {}
+[18.726112] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/wall_test/model.config\n'}
+[18.776672] (-) TimerEvent: {}
+[18.792307] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/models/wall_test/wall.sdf\n'}
+[18.876982] (-) TimerEvent: {}
+[18.891525] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/config/slam/mapper_params_online_async.yaml\n'}
+[18.939188] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/config/slam_rviz.rviz\n'}
+[18.974326] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.xml\n'}
+[18.977046] (-) TimerEvent: {}
+[19.063200] (mam_eurobot_2026) StdoutLine: {'line': b'-- Symlinking: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/ament_index/resource_index/packages/mam_eurobot_2026\n'}
+[19.077280] (-) TimerEvent: {}
+[19.178171] (-) TimerEvent: {}
+[19.216566] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/pythonpath.sh\n'}
+[19.265206] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/pythonpath.dsv\n'}
+[19.278391] (-) TimerEvent: {}
+[19.379401] (-) TimerEvent: {}
+[19.400567] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[19.478292] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[19.479940] (-) TimerEvent: {}
+[19.562850] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[19.580172] (-) TimerEvent: {}
+[19.657972] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[19.680408] (-) TimerEvent: {}
+[19.781405] (-) TimerEvent: {}
+[19.865779] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/__init__.py\n'}
+[19.881638] (-) TimerEvent: {}
+[19.952835] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/architecture ROS.svg\n'}
+[19.981869] (-) TimerEvent: {}
+[20.047368] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/half_spin.py\n'}
+[20.082084] (-) TimerEvent: {}
+[20.125887] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/key_ctrl.py\n'}
+[20.182248] (-) TimerEvent: {}
+[20.207181] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/open_cv_cam.py\n'}
+[20.280124] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/py_test.py\n'}
+[20.282416] (-) TimerEvent: {}
+[20.328874] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/py_test.py\n'}
+[20.377382] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/key_ctrl.py\n'}
+[20.382588] (-) TimerEvent: {}
+[20.417709] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/half_spin.py\n'}
+[20.458670] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/lib/mam_eurobot_2026/open_cv_cam.py\n'}
+[20.482786] (-) TimerEvent: {}
+[20.568855] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/ament_index/resource_index/package_run_dependencies/mam_eurobot_2026\n'}
+[20.582990] (-) TimerEvent: {}
+[20.683384] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/ament_index/resource_index/parent_prefix_path/mam_eurobot_2026\n'}
+[20.685203] (-) TimerEvent: {}
+[20.731676] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/ament_prefix_path.sh\n'}
+[20.785468] (-) TimerEvent: {}
+[20.789714] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/ament_prefix_path.dsv\n'}
+[20.838865] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/path.sh\n'}
+[20.885702] (-) TimerEvent: {}
+[20.900516] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/environment/path.dsv\n'}
+[20.951512] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/local_setup.bash\n'}
+[20.985871] (-) TimerEvent: {}
+[21.002564] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/local_setup.sh\n'}
+[21.053719] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/local_setup.zsh\n'}
+[21.086089] (-) TimerEvent: {}
+[21.109581] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/local_setup.dsv\n'}
+[21.136958] (mam_eurobot_2026) StdoutLine: {'line': b'-- Symlinking: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.dsv\n'}
+[21.186331] (-) TimerEvent: {}
+[21.287328] (-) TimerEvent: {}
+[21.309515] (mam_eurobot_2026) StdoutLine: {'line': b'-- Symlinking: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/ament_index/resource_index/packages/mam_eurobot_2026\n'}
+[21.387513] (-) TimerEvent: {}
+[21.488479] (-) TimerEvent: {}
+[21.499032] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/cmake/mam_eurobot_2026Config.cmake\n'}
+[21.561538] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/cmake/mam_eurobot_2026Config-version.cmake\n'}
+[21.588710] (-) TimerEvent: {}
+[21.611681] (mam_eurobot_2026) StdoutLine: {'line': b'-- Up-to-date symlink: /workspaces/mam_eurobot_2026/install/mam_eurobot_2026/share/mam_eurobot_2026/package.xml\n'}
+[21.688915] (-) TimerEvent: {}
+[21.789801] (-) TimerEvent: {}
+[21.890869] (-) TimerEvent: {}
+[21.991934] (-) TimerEvent: {}
+[22.093014] (-) TimerEvent: {}
+[22.194133] (-) TimerEvent: {}
+[22.295008] (-) TimerEvent: {}
+[22.366975] (mam_eurobot_2026) StdoutLine: {'line': b"Listing '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026'...\n"}
+[22.369314] (mam_eurobot_2026) StdoutLine: {'line': b"Listing '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/config'...\n"}
+[22.371913] (mam_eurobot_2026) StdoutLine: {'line': b"Listing '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/config/slam'...\n"}
+[22.374218] (mam_eurobot_2026) StdoutLine: {'line': b"Compiling '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/key_ctrl.py'...\n"}
+[22.376184] (mam_eurobot_2026) StdoutLine: {'line': b"Compiling '/workspaces/mam_eurobot_2026/install/mam_eurobot_2026/local/lib/python3.10/dist-packages/mam_eurobot_2026/py_test.py'...\n"}
+[22.392462] (mam_eurobot_2026) CommandEnded: {'returncode': 0}
+[22.397284] (-) TimerEvent: {}
+[22.498615] (-) TimerEvent: {}
+[22.600179] (-) TimerEvent: {}
+[22.701272] (-) TimerEvent: {}
+[22.804288] (-) TimerEvent: {}
+[22.916241] (-) TimerEvent: {}
+[23.017262] (-) TimerEvent: {}
+[23.125758] (-) TimerEvent: {}
+[23.248135] (-) TimerEvent: {}
+[23.350352] (-) TimerEvent: {}
+[23.451873] (-) TimerEvent: {}
+[23.552837] (-) TimerEvent: {}
+[23.653855] (-) TimerEvent: {}
+[23.755183] (-) TimerEvent: {}
+[23.881676] (-) TimerEvent: {}
+[23.982705] (-) TimerEvent: {}
+[24.083819] (-) TimerEvent: {}
+[24.196643] (-) TimerEvent: {}
+[24.297578] (-) TimerEvent: {}
+[24.409057] (-) TimerEvent: {}
+[24.516555] (-) TimerEvent: {}
+[24.617545] (-) TimerEvent: {}
+[24.718355] (-) TimerEvent: {}
+[24.819197] (-) TimerEvent: {}
+[24.880874] (mam_eurobot_2026) JobEnded: {'identifier': 'mam_eurobot_2026', 'rc': 0}
+[24.902578] (-) EventReactorShutdown: {}

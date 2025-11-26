@@ -1,0 +1,12 @@
+/workspaces/mam_eurobot_2026/build/CMakeFiles/uninstall.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/mam_eurobot_2026_uninstall.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/cpp_test.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/ament_cmake_python_copy_mam_eurobot_2026.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/ament_cmake_python_build_mam_eurobot_2026_egg.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/test.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/edit_cache.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/rebuild_cache.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/list_install_components.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/install.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/install/local.dir
+/workspaces/mam_eurobot_2026/build/CMakeFiles/install/strip.dir

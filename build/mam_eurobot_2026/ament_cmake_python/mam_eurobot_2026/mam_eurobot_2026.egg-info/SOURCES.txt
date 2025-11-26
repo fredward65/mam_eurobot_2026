@@ -1,0 +1,10 @@
+setup.py
+mam_eurobot_2026/__init__.py
+mam_eurobot_2026/half_spin.py
+mam_eurobot_2026/key_ctrl.py
+mam_eurobot_2026/open_cv_cam.py
+mam_eurobot_2026/py_test.py
+mam_eurobot_2026.egg-info/PKG-INFO
+mam_eurobot_2026.egg-info/SOURCES.txt
+mam_eurobot_2026.egg-info/dependency_links.txt
+mam_eurobot_2026.egg-info/top_level.txt

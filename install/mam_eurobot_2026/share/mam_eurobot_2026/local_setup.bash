@@ -1,0 +1,1 @@
+/workspaces/mam_eurobot_2026/build/mam_eurobot_2026/ament_cmake_environment_hooks/local_setup.bash
